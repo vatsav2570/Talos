@@ -1,0 +1,19 @@
+# Runtime dependencies (tested with Python 3.11 on Windows 11).
+PySide6>=6.6,<7
+langgraph>=0.2,<2
+pydantic>=2.5,<3
+pydantic-settings>=2.2,<3
+python-dotenv>=1.0
+PyYAML>=6.0
+openai>=1.60
+pyautogui>=0.9.54
+pywinauto>=0.6.8; sys_platform == "win32"
+pywin32>=306; sys_platform == "win32"
+pynput>=1.7.6
+pyperclip>=1.8.2
+mss>=9.0
+Pillow>=10.0
+opencv-python-headless>=4.8
+numpy>=1.26
+# mcp 2.x renamed FastMCP; stay on 1.x until the adapter is ported.
+mcp>=1.2,<2

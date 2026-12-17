@@ -1,0 +1,7 @@
+# OPTIONAL: Microsoft OmniParser support (GPU recommended, downloads model weights).
+# The core application does NOT need any of this. See docs/setup.md ("OmniParser").
+# Install PyTorch from https://pytorch.org first (pick the build matching your CUDA version), then:
+ultralytics>=8.2
+transformers>=4.40
+easyocr>=1.7
+supervision>=0.20

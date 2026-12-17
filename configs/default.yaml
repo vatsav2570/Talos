@@ -1,0 +1,23 @@
+# Non-secret defaults. Precedence (highest first): environment variables > .env > this file.
+# Secrets (API keys) must never be placed here.
+max_agent_steps: 40
+max_task_duration_seconds: 600
+llm_timeout_seconds: 60
+max_llm_retries: 3
+max_llm_calls: 150
+max_action_retries: 3
+max_repeated_actions: 3
+
+cursor_movement_duration: 0.8
+action_preview_delay: 0.5
+post_action_delay: 0.4
+
+grounding_mode: hybrid
+use_set_of_mark: true
+screenshot_max_side: 1568
+verify_completion: true
+
+emergency_stop_hotkey: ctrl+alt+esc
+pause_hotkey: ctrl+alt+p
+history_retention_days: 90
+log_level: INFO

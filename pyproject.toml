@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "desktop-ai-agent"
+version = "0.1.0"
+description = "Autonomous AI desktop agent that visibly operates the real Windows desktop (PySide6 + LangGraph + Azure OpenAI)."
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+license = { text = "MIT" }
+dependencies = [
+  "PySide6>=6.6",
+  "langgraph>=0.2",
+  "pydantic>=2.5",
+  "pydantic-settings>=2.2",
+  "python-dotenv>=1.0",
+  "PyYAML>=6.0",
+  "openai>=1.60",
+  "pyautogui>=0.9.54",
+  "pywinauto>=0.6.8; sys_platform == 'win32'",
+  "pywin32>=306; sys_platform == 'win32'",
+  "pynput>=1.7.6",
+  "pyperclip>=1.8.2",
+  "mss>=9.0",
+  "Pillow>=10.0",
+  "opencv-python-headless>=4.8",
+  "numpy>=1.26",
+  "mcp>=1.2",
+]
+
+[project.scripts]
+desktop-ai-agent = "desktop_agent.application:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "W"]
+ignore = ["E501", "B008", "UP042"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = [
+  "manual: opt-in tests that drive the REAL desktop (set DESKTOP_AGENT_MANUAL_TESTS=1)",
+]
+
+
